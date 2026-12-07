@@ -1,0 +1,45 @@
+p = 0.0: identical space-time histories: True,  J = 0.6500 vs 0.6500
+p = 0.3: identical space-time histories: True,  J = 0.3705 vs 0.3705
+p = 0.5: identical space-time histories: True,  J = 0.2560 vs 0.2560
+p = 0.3: J = 0.3626, cars in every row: 105-105, fraction of stopped cars = 0.476
+p = 0.0: J = 0.6500, cars in every row: 105-105, fraction of stopped cars = 0.181
+p = 0.3: jams move at about -0.60 cells per step
+p = 0.0: jams move at about -1.00 cells per step
+p = 0: largest |J - min(5 rho, 1 - rho)| = 0.0000 at rho = 0.19
+p = 0: max flow J = 0.8300 at rho = 0.17   (exact 5/6 = 0.8333 at 1/6 = 0.167)
+p = 0.3: max flow J = 0.4683 +- 0.0077 at rho = 0.11
+p = 0.3, rho = 0.02: J = 0.0939, free-flow estimate rho(vmax - p) = 0.0940
+p = 0.3, rho = 0.04: J = 0.1876, free-flow estimate rho(vmax - p) = 0.1880
+rho = 0.35: J(p=0) = 0.6500, J(p=0.3) = 0.3719
+rho = 0.5: J(p=0) = 0.5000, J(p=0.3) = 0.2965
+rho = 0.8: J(p=0) = 0.2000, J(p=0.3) = 0.1303
+rho = 0.04:  n_stop(p=0) = 0.0000   n_stop(p=0.3) = 0.0000
+rho = 0.06:  n_stop(p=0) = 0.0000   n_stop(p=0.3) = 0.0000
+rho = 0.08:  n_stop(p=0) = 0.0000   n_stop(p=0.3) = 0.0000
+rho = 0.10:  n_stop(p=0) = 0.0000   n_stop(p=0.3) = 0.0034
+rho = 0.12:  n_stop(p=0) = 0.0000   n_stop(p=0.3) = 0.0792
+rho = 0.14:  n_stop(p=0) = 0.0000   n_stop(p=0.3) = 0.1631
+rho = 0.16:  n_stop(p=0) = 0.0000   n_stop(p=0.3) = 0.2110
+rho = 0.17:  n_stop(p=0) = 0.0012   n_stop(p=0.3) = 0.2428
+rho = 0.18:  n_stop(p=0) = 0.0122   n_stop(p=0.3) = 0.2517
+rho = 0.20:  n_stop(p=0) = 0.0120   n_stop(p=0.3) = 0.3008
+rho = 0.25:  n_stop(p=0) = 0.0536   n_stop(p=0.3) = 0.3754
+rho = 0.30:  n_stop(p=0) = 0.1173   n_stop(p=0.3) = 0.4302
+rho = 0.10: clusters counted =    3579, mean size =  1.67, largest =    8, P(s >= 10) = 0.0000
+rho = 0.11: clusters counted =   23403, mean size =  1.90, largest =   12, P(s >= 10) = 0.0004
+rho = 0.12: clusters counted =   53986, mean size =  1.89, largest =   11, P(s >= 10) = 0.0011
+rho = 0.14: clusters counted =  110240, mean size =  2.04, largest =   17, P(s >= 10) = 0.0032
+rho = 0.20: clusters counted =  291730, mean size =  2.05, largest =   17, P(s >= 10) = 0.0024
+single lane (p=0.3): max J per lane = 0.4683 at rho = 0.11
+two lanes   (p=0.3): max J per lane = 0.4887 +- 0.0077 at rho = 0.11
+increase in max flow per lane: 4.4 %
+rho = 0.05: J two-lane = 0.2345, J single = 0.2342, ratio = 1.001, lane changes per car per step = 0.0013, share in lane 1 = 0.501
+rho = 0.08: J two-lane = 0.3736, J single = 0.3730, ratio = 1.002, lane changes per car per step = 0.0016, share in lane 1 = 0.499
+rho = 0.10: J two-lane = 0.4637, J single = 0.4584, ratio = 1.011, lane changes per car per step = 0.0013, share in lane 1 = 0.501
+rho = 0.15: J two-lane = 0.4686, J single = 0.4556, ratio = 1.029, lane changes per car per step = 0.0022, share in lane 1 = 0.500
+rho = 0.28: J two-lane = 0.4106, J single = 0.4021, ratio = 1.021, lane changes per car per step = 0.0023, share in lane 1 = 0.500
+rho = 0.48: J two-lane = 0.3093, J single = 0.3065, ratio = 1.009, lane changes per car per step = 0.0006, share in lane 1 = 0.499
+rho = 0.68: J two-lane = 0.2004, J single = 0.1999, ratio = 1.003, lane changes per car per step = 0.0000, share in lane 1 = 0.501
+highest lane-change rate = 0.0027 at rho = 0.17
+lane-change rate below 1e-4 from rho = 0.64
+lane 1 share stays between 0.492 and 0.502
